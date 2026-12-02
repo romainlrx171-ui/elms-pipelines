@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-02T12:00:15Z",
+  "generated_at": "2026-12-02T13:00:15Z",
   "totals": {
     "prospects_total": 639,
     "prospects_active": 415,
-    "sends_total": 1480,
+    "sends_total": 1482,
     "replies_total": 71,
     "replies_positive": 7,
     "campaigns_active": 208,
-    "upcoming_14d": 8
+    "upcoming_14d": 6
   },
   "programs": [
     {
@@ -45,10 +45,10 @@
         },
         "campaigns_total": 95,
         "campaigns_active": 93,
-        "sends_total": 734,
+        "sends_total": 735,
         "replies_total": 23,
         "replies_positive": 3,
-        "upcoming_14d": 5
+        "upcoming_14d": 4
       }
     },
     {
@@ -117,10 +117,10 @@
         },
         "campaigns_total": 84,
         "campaigns_active": 83,
-        "sends_total": 555,
+        "sends_total": 556,
         "replies_total": 32,
         "replies_positive": 3,
-        "upcoming_14d": 3
+        "upcoming_14d": 2
       }
     },
     {

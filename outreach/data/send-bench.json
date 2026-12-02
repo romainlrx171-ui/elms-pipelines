@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-02T12:00:15Z",
+  "generated_at": "2026-12-02T13:00:15Z",
   "totals": {
-    "sends_total": 1480,
+    "sends_total": 1482,
     "sends_bounced": 30,
     "replies_total": 71,
     "replies_positive": 7,
-    "reply_rate": 0.048,
-    "bounce_rate": 0.0203
+    "reply_rate": 0.0479,
+    "bounce_rate": 0.0202
   },
   "programs": [
     {
       "program": "BD_ELMS_HOSPITALITY",
-      "sends_total": 555,
-      "sends_ok": 476,
+      "sends_total": 556,
+      "sends_ok": 477,
       "sends_bounced": 13,
       "sends_error": 71,
       "replies_total": 32,
@@ -23,14 +23,14 @@
       "placement_primary": 0,
       "placement_promotions": 0,
       "placement_spam": 0,
-      "reply_rate": 0.0577,
+      "reply_rate": 0.0576,
       "bounce_rate": 0.0234,
       "positive_rate": 0.0054
     },
     {
       "program": "ELMS_SPONSORS",
-      "sends_total": 734,
-      "sends_ok": 669,
+      "sends_total": 735,
+      "sends_ok": 670,
       "sends_bounced": 13,
       "sends_error": 52,
       "replies_total": 23,
@@ -76,10 +76,10 @@
     {
       "touch_n": 2,
       "program": "BD_ELMS_HOSPITALITY",
-      "sends_total": 170,
+      "sends_total": 171,
       "replies_total": 2,
       "bounced": 2,
-      "reply_rate": 0.0118
+      "reply_rate": 0.0117
     },
     {
       "touch_n": 3,
@@ -108,10 +108,10 @@
     {
       "touch_n": 2,
       "program": "ELMS_SPONSORS",
-      "sends_total": 213,
+      "sends_total": 214,
       "replies_total": 6,
       "bounced": 5,
-      "reply_rate": 0.0282
+      "reply_rate": 0.028
     },
     {
       "touch_n": 3,
@@ -3167,6 +3167,13 @@
       "reply_rate": 0.0
     },
     {
+      "subject": "Re: SERMA et l'endurance",
+      "program": "BD_ELMS_HOSPITALITY",
+      "sends_total": 1,
+      "replies_total": 0,
+      "reply_rate": 0.0
+    },
+    {
       "subject": "Re: DELO and motorsport",
       "program": "BD_ELMS_HOSPITALITY",
       "sends_total": 1,
@@ -3183,6 +3190,13 @@
     {
       "subject": "Re: An idea for AB Dynamics in 2027",
       "program": "BD_ELMS_HOSPITALITY",
+      "sends_total": 1,
+      "replies_total": 0,
+      "reply_rate": 0.0
+    },
+    {
+      "subject": "Re: An idea for 1GLOBAL in 2027",
+      "program": "ELMS_SPONSORS",
       "sends_total": 1,
       "replies_total": 0,
       "reply_rate": 0.0
