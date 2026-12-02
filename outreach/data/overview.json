@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-02T11:00:21Z",
+  "generated_at": "2026-12-02T12:00:15Z",
   "totals": {
     "prospects_total": 639,
     "prospects_active": 415,
-    "sends_total": 1479,
+    "sends_total": 1480,
     "replies_total": 71,
     "replies_positive": 7,
     "campaigns_active": 208,
-    "upcoming_14d": 10
+    "upcoming_14d": 8
   },
   "programs": [
     {
@@ -117,10 +117,10 @@
         },
         "campaigns_total": 84,
         "campaigns_active": 83,
-        "sends_total": 554,
+        "sends_total": 555,
         "replies_total": 32,
         "replies_positive": 3,
-        "upcoming_14d": 5
+        "upcoming_14d": 3
       }
     },
     {
