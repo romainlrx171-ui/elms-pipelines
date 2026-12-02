@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-25T16:00:17Z",
+  "generated_at": "2026-12-02T10:00:22Z",
   "totals": {
-    "sends_total": 1475,
+    "sends_total": 1477,
     "sends_bounced": 30,
     "replies_total": 71,
     "replies_positive": 7,
@@ -11,8 +11,8 @@
   "programs": [
     {
       "program": "BD_ELMS_HOSPITALITY",
-      "sends_total": 550,
-      "sends_ok": 471,
+      "sends_total": 552,
+      "sends_ok": 473,
       "sends_bounced": 13,
       "sends_error": 71,
       "replies_total": 32,
@@ -23,9 +23,9 @@
       "placement_primary": 0,
       "placement_promotions": 0,
       "placement_spam": 0,
-      "reply_rate": 0.0582,
+      "reply_rate": 0.058,
       "bounce_rate": 0.0236,
-      "positive_rate": 0.0055
+      "positive_rate": 0.0054
     },
     {
       "program": "ELMS_SPONSORS",
@@ -76,10 +76,10 @@
     {
       "touch_n": 2,
       "program": "BD_ELMS_HOSPITALITY",
-      "sends_total": 165,
+      "sends_total": 167,
       "replies_total": 2,
       "bounced": 2,
-      "reply_rate": 0.0121
+      "reply_rate": 0.012
     },
     {
       "touch_n": 3,
@@ -3148,6 +3148,20 @@
     {
       "subject": "Reaching CTOs, not fans",
       "program": "ELMS_SPONSORS",
+      "sends_total": 1,
+      "replies_total": 0,
+      "reply_rate": 0.0
+    },
+    {
+      "subject": "Re: An idea for IDIADA in 2027",
+      "program": "BD_ELMS_HOSPITALITY",
+      "sends_total": 1,
+      "replies_total": 0,
+      "reply_rate": 0.0
+    },
+    {
+      "subject": "Re: An idea for AB Dynamics in 2027",
+      "program": "BD_ELMS_HOSPITALITY",
       "sends_total": 1,
       "replies_total": 0,
       "reply_rate": 0.0
