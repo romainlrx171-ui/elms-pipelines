@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-02T13:00:15Z",
+  "generated_at": "2026-12-02T14:00:14Z",
   "totals": {
-    "sends_total": 1482,
+    "sends_total": 1484,
     "sends_bounced": 30,
     "replies_total": 71,
     "replies_positive": 7,
-    "reply_rate": 0.0479,
+    "reply_rate": 0.0478,
     "bounce_rate": 0.0202
   },
   "programs": [
@@ -29,8 +29,8 @@
     },
     {
       "program": "ELMS_SPONSORS",
-      "sends_total": 735,
-      "sends_ok": 670,
+      "sends_total": 737,
+      "sends_ok": 672,
       "sends_bounced": 13,
       "sends_error": 52,
       "replies_total": 23,
@@ -41,8 +41,8 @@
       "placement_primary": 0,
       "placement_promotions": 0,
       "placement_spam": 0,
-      "reply_rate": 0.0313,
-      "bounce_rate": 0.0177,
+      "reply_rate": 0.0312,
+      "bounce_rate": 0.0176,
       "positive_rate": 0.0041
     },
     {
@@ -108,10 +108,10 @@
     {
       "touch_n": 2,
       "program": "ELMS_SPONSORS",
-      "sends_total": 214,
+      "sends_total": 216,
       "replies_total": 6,
       "bounced": 5,
-      "reply_rate": 0.028
+      "reply_rate": 0.0278
     },
     {
       "touch_n": 3,
@@ -3167,6 +3167,13 @@
       "reply_rate": 0.0
     },
     {
+      "subject": "Re: Une idée pour Advens en 2027",
+      "program": "ELMS_SPONSORS",
+      "sends_total": 1,
+      "replies_total": 0,
+      "reply_rate": 0.0
+    },
+    {
       "subject": "Re: SERMA et l'endurance",
       "program": "BD_ELMS_HOSPITALITY",
       "sends_total": 1,
@@ -3196,6 +3203,13 @@
     },
     {
       "subject": "Re: An idea for 1GLOBAL in 2027",
+      "program": "ELMS_SPONSORS",
+      "sends_total": 1,
+      "replies_total": 0,
+      "reply_rate": 0.0
+    },
+    {
+      "subject": "Re: ABAX and endurance racing",
       "program": "ELMS_SPONSORS",
       "sends_total": 1,
       "replies_total": 0,
